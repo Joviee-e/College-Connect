@@ -1,0 +1,311 @@
+.wrapper {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--card) 95%, transparent);
+  padding: 18px;
+  box-shadow: 0 14px 32px color-mix(in srgb, var(--foreground) 8%, transparent);
+}
+
+.message { margin: 8px 0; font-size: 0.9rem; color: var(--muted-foreground); }
+.error { color: #dc2626; }
+.success { color: #16a34a; }
+
+.dashboardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.pageTitle { margin: 0; font-size: 2rem; line-height: 1.15; color: var(--foreground); }
+.pageSubtitle { margin: 6px 0 0; color: var(--muted-foreground); }
+.headerActions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.profileCard,
+.metricCard,
+.stripCard,
+.panelCard,
+.tableCard,
+.recentHistoryCard {
+  border: 1px solid color-mix(in srgb, var(--border) 88%, transparent);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--card) 92%, var(--background) 8%);
+}
+
+.profileCard { margin-top: 14px; padding: 14px; }
+.profileBody { display: flex; align-items: center; gap: 12px; }
+.avatar,
+.avatarFallback {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--primary) 22%, var(--background) 78%);
+  color: var(--foreground);
+}
+.profileMeta { display: grid; gap: 5px; }
+.profileNameRow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.studentName { margin: 0; font-size: 2rem; line-height: 1; color: var(--foreground); font-weight: 800; }
+.activeBadge {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--primary) 18%, transparent);
+  color: var(--primary);
+  font-weight: 700;
+}
+.profilePrimary,
+.profileSecondary { margin: 0; color: var(--muted-foreground); font-size: 0.96rem; }
+
+.statsRow {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 12px;
+}
+.metricCard { padding: 14px; display: grid; gap: 8px; }
+.metricCard p { margin: 0; color: var(--muted-foreground); font-size: 0.83rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.metricCard h3 { margin: 0; font-size: 2.25rem; color: var(--foreground); }
+.metricCard small { color: var(--muted-foreground); font-size: 0.86rem; }
+.warningMetric { border-left: 3px solid color-mix(in srgb, #f59e0b 72%, var(--border)); }
+.progressTrack {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--muted) 65%, var(--background));
+  overflow: hidden;
+}
+.progressTrack span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary);
+}
+
+.controlBar {
+  margin-top: 14px;
+  border: 1px solid color-mix(in srgb, var(--border) 90%, transparent);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: color-mix(in srgb, var(--background) 82%, transparent);
+}
+.monthControls,
+.controlActions,
+.tableActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.weekRange { color: var(--foreground); font-size: 0.9rem; }
+
+.input {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--background) 90%, transparent);
+  color: var(--foreground);
+  padding: 7px 10px;
+  font-size: 0.9rem;
+}
+.inputWide {
+  grid-column: span 2;
+  min-height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--background) 90%, transparent);
+  color: var(--foreground);
+  padding: 7px 10px;
+}
+
+.primaryBtn,
+.secondaryBtn,
+.dangerBtn {
+  min-height: 36px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  padding: 7px 12px;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+.primaryBtn:hover,
+.secondaryBtn:hover,
+.dangerBtn:hover { transform: translateY(-1px); }
+.primaryBtn { background: var(--primary); color: var(--primary-foreground); }
+.secondaryBtn {
+  background: color-mix(in srgb, var(--background) 85%, transparent);
+  border-color: var(--border);
+  color: var(--foreground);
+}
+.dangerBtn {
+  background: color-mix(in srgb, #ef4444 18%, transparent);
+  border-color: color-mix(in srgb, #ef4444 50%, var(--border));
+  color: var(--foreground);
+}
+
+.stripCard { margin-top: 14px; padding: 12px; }
+.sectionHead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sectionHead h3,
+.panelCard h3,
+.tableCard h3,
+.recentHistoryCard h3 { margin: 0; font-size: 1.1rem; color: var(--foreground); }
+.weekRow {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(88px, 1fr));
+  gap: 8px;
+}
+.weekDayCard {
+  border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+  border-radius: 10px;
+  padding: 10px 8px;
+  display: grid;
+  gap: 2px;
+  text-align: center;
+  background: color-mix(in srgb, var(--background) 90%, transparent);
+  color: var(--foreground);
+  cursor: pointer;
+}
+.weekDayCard span { font-size: 0.72rem; letter-spacing: 0.05em; color: var(--muted-foreground); }
+.weekDayCard strong { font-size: 1.45rem; line-height: 1; }
+.weekDayCard small { font-size: 0.72rem; text-transform: uppercase; font-weight: 700; }
+
+.status_present { background: color-mix(in srgb, #22c55e 18%, var(--card)); }
+.status_absent { background: color-mix(in srgb, #ef4444 16%, var(--card)); }
+.status_late { background: color-mix(in srgb, #f59e0b 18%, var(--card)); }
+.status_holiday { background: color-mix(in srgb, #6b7280 18%, var(--card)); }
+.status_no_class { background: color-mix(in srgb, var(--muted) 62%, var(--background) 38%); }
+.todayCard { box-shadow: 0 0 0 2px color-mix(in srgb, var(--ring) 30%, transparent); border-color: color-mix(in srgb, var(--ring) 65%, transparent); }
+.selectedMeta { margin: 10px 0 0; color: var(--muted-foreground); font-size: 0.88rem; }
+.selectedMeta strong { color: var(--foreground); }
+.linkInline {
+  margin-left: 8px;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.panelCard,
+.tableCard,
+.recentHistoryCard { margin-top: 14px; padding: 12px; }
+.formGrid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr));
+  gap: 8px;
+}
+.plannedBox { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 10px; }
+.plannedBox h4 { margin: 0 0 8px; color: var(--foreground); }
+.planRow {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1fr 1fr auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.planBase { display: flex; flex-direction: column; gap: 2px; }
+.planBase strong { color: var(--foreground); font-size: 0.92rem; }
+.planBase span { color: var(--muted-foreground); font-size: 0.82rem; }
+.overrideInfo { margin: 10px 0 0; color: var(--muted-foreground); font-size: 0.9rem; }
+
+.dayCard { margin-top: 10px; border: 1px solid var(--border); border-radius: 12px; padding: 10px; }
+.dayCardHead { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.timetableRow { display: grid; grid-template-columns: repeat(5, minmax(120px, 1fr)); gap: 8px; margin-bottom: 8px; }
+
+.searchRow { margin-top: 10px; }
+.tableWrap { margin-top: 10px; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; min-width: 900px; }
+.table th,
+.table td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: middle; color: var(--foreground); }
+.table th { font-size: 0.84rem; color: var(--muted-foreground); font-weight: 600; }
+.timePair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.subtle { color: var(--muted-foreground); font-size: 0.9rem; }
+
+.subjectGrid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 10px;
+}
+.subjectCard {
+  border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.subjectCard h4 { margin: 4px 0; color: var(--foreground); font-size: 1.2rem; }
+.subjectCard p,
+.subjectCard small { margin: 0; color: var(--muted-foreground); }
+.subjectRight { display: grid; justify-items: end; align-content: space-between; gap: 4px; }
+.subjectRight strong { font-size: 2rem; line-height: 1; color: var(--foreground); }
+.subjectRight span { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; }
+.subject_safe { border-left: 3px solid #22c55e; }
+.subject_warning { border-left: 3px solid #f59e0b; }
+.subject_critical { border-left: 3px solid #ef4444; }
+.subject_excellent { border-left: 3px solid color-mix(in srgb, var(--primary) 80%, #22c55e); }
+
+.historyList { margin-top: 10px; display: grid; gap: 8px; max-height: 360px; overflow: auto; }
+.historyItem {
+  border: 1px solid color-mix(in srgb, var(--border) 88%, transparent);
+  border-radius: 10px;
+  padding: 9px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.historyItem strong { color: var(--foreground); font-size: 0.95rem; }
+.historyItem p { margin: 2px 0 0; color: var(--muted-foreground); font-size: 0.82rem; }
+.historyDot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex: 0 0 11px;
+}
+.history_present,
+.history_substituted,
+.history_extra { background: #22c55e; }
+.history_absent { background: #ef4444; }
+.history_late { background: #f59e0b; }
+.history_cancelled { background: #6b7280; }
+.linkAction {
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0;
+}
+
+@media (max-width: 1150px) {
+  .statsRow { grid-template-columns: 1fr 1fr; }
+  .weekRow { grid-template-columns: repeat(4, minmax(84px, 1fr)); }
+  .formGrid { grid-template-columns: 1fr 1fr; }
+  .planRow { grid-template-columns: 1fr; }
+  .subjectGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .wrapper { padding: 12px; }
+  .studentName { font-size: 1.6rem; }
+  .profileBody { align-items: flex-start; }
+  .statsRow,
+  .formGrid,
+  .timetableRow,
+  .weekRow { grid-template-columns: 1fr; }
+  .inputWide { grid-column: span 1; }
+}
