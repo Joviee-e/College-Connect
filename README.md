@@ -1,6 +1,6 @@
 # Collage Connect
 
-A full-stack campus collaboration platform built with **Next.js + Flask** for role-based student and faculty workflows, messaging, groups, attendance, announcements, and AI-assisted utilities.
+A full-stack campus collaboration application built with **Next.js + Flask** for role-based student and faculty workflows, messaging, groups, attendance, announcements, and AI-assisted utilities.
 
 ## Table Of Contents
 - [Overview](#overview)
